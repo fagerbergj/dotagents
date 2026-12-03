@@ -3,6 +3,7 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 // llama-swap's /v1/models reports ids only, so windows and capabilities live here: the -c
 // flags in home-server's llm-swap.yaml (jaison) and llm-swap-media.yaml (media).
 const MODELS: Record<string, { ctx: number; vision?: boolean; reasoning?: boolean }> = {
+  "hy4-flash": { ctx: 262144, vision: true, reasoning: true }, // strata-hy4 --max-context 262144 (--batch 4) + GPU vision
   "qwen3.8-27b": { ctx: 262144, vision: true, reasoning: true }, // vLLM, so ctx is its MAXLEN env
   "qwen3.8-flash-next": { ctx: 262144, vision: true, reasoning: true },
   "muse-glimmer-30b": { ctx: 131072, vision: true, reasoning: true },
