@@ -39,6 +39,7 @@ A design system for product screens and internal tools that should feel calm and
 5. **Generous radius, tight type.** Cards are `rounded-2xl`, controls `rounded-[10px]`, and chips `rounded-md` or `rounded-full`. Headings use negative letter-spacing.
 6. **Quiet until needed.** Row-level secondary actions stay hidden until hover or focus, and always show on touch screens. Empty states say what will appear there and how to get it.
 7. **Native elements first.** Style buttons, selects, `details`/`summary`, tables, and textareas with utilities, without a component kit. Add ARIA (`role="tablist"`, `aria-pressed`, `aria-live`) only where native semantics run out.
+8. **Zero AI-slop chrome or copy.** Before building, write a 2-sentence design constitution naming the product, primary task, and one deliberate signature element. Never ship purple/indigo-to-cyan gradients or `bg-clip-text` headlines, `backdrop-blur` over solid backgrounds, 3–4px colored left-border accent stripes on cards, nested cards-in-cards, identical icon-card bento grids, emoji-as-icons, middot metadata soup (`a · b · c`), centered marketing heroes on utility screens, dead controls (`onClick={() => {}}`, `href="#"`), or hollow buzzword copy (`supercharge`, `seamless`, `elevate`, `unleash`, `next-generation`, `10x`).
 
 ## Procedure
 
